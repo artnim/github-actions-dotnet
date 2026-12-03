@@ -1,5 +1,7 @@
 name: PR Verify
-
+  j
+env:
+  DOTNET_VERSION: 8.0.x
 on:
   pull_request:
     branches: [ "main" ]
